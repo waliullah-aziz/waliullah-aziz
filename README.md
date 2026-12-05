@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Waliullah%20Aziz&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Computer%20science%20%C2%B7%20front-end%20craft%20%C2%B7%20Herat%2C%20Afghanistan&descAlignY=62&descSize=15" width="100%" alt="Waliullah Aziz" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=Waliullah%20Aziz&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%C2%B7%20AI%20%26%20Web%20%C2%B7%20Herat%2C%20Afghanistan&descAlignY=62&descSize=15" width="100%" alt="Waliullah Aziz" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=8B9BFF&center=false&vCenter=true&width=560&lines=Founder+of+RAAH;Python+intern+%40+CodeAlpha;First-year+student+%E2%80%94+University+of+the+People;Building+from+Herat%2C+Afghanistan)](https://github.com/waliullah-aziz)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=8B9BFF&center=false&vCenter=true&width=560&lines=Software+Developer+%E2%80%94+AI+%26+Web;Currently+learning+and+working;Building+from+Herat%2C+Afghanistan)](https://github.com/waliullah-aziz)
 
-I am a student from Herat, Afghanistan. I build real websites, put them live on the internet, and learn in public. RAAH and LUMEN are my biggest works until now — I designed them, built them, and deployed them alone, end to end. My first small project was a chatbot in pure Python. Now I am studying computer science seriously, and every year my projects will be bigger.
+I am a software developer working in AI and the web, based in Herat, Afghanistan. I design, build and deploy real products end to end — RAAH and LUMEN are my biggest works so far. I am currently learning and working: studying business administration and computer science, and shipping new projects in the open.
 
 ## My tools
 
@@ -10,7 +10,7 @@ I am a student from Herat, Afghanistan. I build real websites, put them live on 
 
 Every tool here names the work that proves it — no percentages, no bars:
 
-**React · TypeScript** — RAAH and this portfolio · **Three.js · WebGL** — LUMEN and Dune Runner · **Supabase · PostgreSQL** — RAAH's bookings and seat holds, enforced in the database · **Python** — the CodeAlpha builds
+**React · TypeScript** — RAAH and this portfolio · **Three.js · WebGL** — LUMEN and Dune Runner · **Supabase · PostgreSQL** — RAAH's bookings and seat holds, enforced in the database · **Python** — AI and automation projects below
 
 ## My work
 
@@ -19,27 +19,27 @@ Every tool here names the work that proves it — no percentages, no bars:
 | <img src="https://waliullah-aziz.pages.dev/work/films/raah-poster.webp" width="340" alt="RAAH — Afghanistan's online bus ticket platform" /> | <b><a href="https://raah.dpdns.org">RAAH</a> — Live</b><br/>Afghanistan's online bus ticket platform. Book a seat from anywhere, in English, Dari or Pashto. A seat hold lasts ten minutes, then frees itself — so no seat is ever sold twice. 42 cities, one shared seat map.<br/>`React` `TypeScript` `Supabase` `PostgreSQL` |
 | <img src="https://waliullah-aziz.pages.dev/work/films/lumen-poster.webp" width="340" alt="LUMEN — a 3D showcase in the browser" /> | <b><a href="https://lumen-1ha.pages.dev">LUMEN</a> — Live</b><br/>A 3D showcase that lives in the browser: a glass instrument over a silk-wave sea, steered by a single scroll. One page, one object — nothing between the visitor and the light.<br/>`Three.js` `WebGL` `JavaScript` |
 | <img src="https://dune-runner.pages.dev/images/dune-world.png" width="340" alt="Dune Runner — a 3D hovercraft game" /> | <b><a href="https://dune-runner.pages.dev">Dune Runner</a> — Live</b><br/>A 3D hovercraft game in a desert canyon — outrun the storm, beat your own best score. Two maps, generative music composed by code, best score saved between visits.<br/>`Next.js` `React Three Fiber` `Three.js` |
-| <img src="https://skillicons.dev/icons?i=python" width="90" alt="Python" /> | <b>Basic Chatbot — my first project</b><br/>A chatbot in pure Python. No libraries, no framework: every reply is a rule I wrote by hand, with while loops and if/else. Built in my CodeAlpha internship — the foundation the bigger projects stand on.<br/>`Python` |
+
+## Projects
+
+Small builds, all public: a language translator, an FAQ chatbot, an AI music generator (LSTM), a rule-based chatbot, a hangman game and a stock portfolio tracker — in the `python-projects` and `python-ai-projects` repositories.
 
 ```python
 waliullah = {
-    "building":  "RAAH — online bus tickets for 42 Afghan cities",
-    "learning":  "Python (CodeAlpha internship) · computer science, studied daily",
-    "studying":  "University of the People — business administration and computer science",
-    "challenge": "Finish 4 internship builds by Dec 10, 2026",
+    "role":     "Software Developer — AI & Web",
+    "building": "RAAH — online bus tickets for 42 Afghan cities",
+    "learning": "Computer science, studied daily",
+    "studying": "Business administration and computer science — University of the People",
 }
 ```
 
 ## Currently
 
-- **Python Programming Intern — CodeAlpha** (Nov–Dec 2026, virtual). Four builds: a rule-based chatbot (shipped), a hangman game, a stock portfolio tracker, an automation script.
+- **Software Developer — AI & Web.** Currently learning and working; new projects ship in the open.
 - **Founder — RAAH.** Real seat maps, ten-minute seat holds, QR tickets, in English, Dari and Pashto.
-- **Student — University of the People.** First year; business administration and computer science.
+- **Studying** business administration and computer science at the University of the People.
 
 ## Reach me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-waliullah--aziz-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waliullah-aziz-87923b443)
-[![Gmail](https://img.shields.io/badge/Gmail-waliullahaziz786%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:waliullahaziz786@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-waliullah--aziz.pages.dev-8B9BFF?style=flat&logo=googlechrome&logoColor=white)](https://waliullah-aziz.pages.dev)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="" />
+- Email: waliullahaziz786@gmail.com
+- LinkedIn: https://www.linkedin.com/in/waliullah-aziz-87923b443
